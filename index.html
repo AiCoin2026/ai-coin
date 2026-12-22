@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI COIN</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#10131b;color:white;
+font-family:Arial,sans-serif;padding:25px 18px;
+}
+header{text-align:center;padding:30px 0}
+.logo{
+width:75px;height:75px;border-radius:22px;
+background:linear-gradient(135deg,#b8e0a0,#62c9b0);
+color:#10131b;display:grid;place-items:center;
+font-size:30px;font-weight:bold;margin:auto;
+}
+h1{font-size:32px;margin:18px 0 8px}
+.sub{color:#aab2c4}
+.panel{
+background:#1b2130;border:1px solid #30394c;
+border-radius:18px;padding:20px;margin-top:25px;
+}
+h2{font-size:20px}
+textarea{
+width:100%;height:115px;border-radius:12px;
+background:#101622;color:white;border:1px solid #39445b;
+padding:14px;font-size:16px;resize:vertical;
+}
+button{
+width:100%;padding:16px;margin-top:14px;
+border:0;border-radius:12px;background:#a9dc9b;
+color:#10131b;font-size:17px;font-weight:bold;
+}
+#answer{color:#d7e4d2;line-height:1.6;white-space:pre-wrap}
+footer{text-align:center;color:#8791a5;margin-top:35px;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">AI</div>
+<h1>AI COIN</h1>
+<div class="sub">Твой умный помощник каждый день</div>
+</header>
+
+<div class="panel">
+<h2>Привет! Чем могу помочь?</h2>
+<div class="sub">Напиши свой вопрос:</div>
+<textarea id="question" placeholder="Например: помоги составить план работы..."></textarea>
+<button onclick="askAI()">Спросить помощника</button>
+<div id="answer"></div>
+</div>
+
+<div class="panel">
+<h2>О нашем проекте</h2>
+<p class="sub">AI COIN — проект, цель которого сделать искусственный интеллект доступным и полезным для обычных людей.</p>
+</div>
+
+<footer>AI COIN © 2026</footer>
+
+<script>
+function askAI(){
+const q=document.getElementById('question').value.trim();
+const a=document.getElementById('answer');
+if(!q){a.textContent='Напиши вопрос, чтобы продолжить.';return;}
+a.textContent='Демонстрация интерфейса AI COIN.\n\nТвой вопрос: '+q+
+'\n\nПомощник готов к подключению искусственного интеллекта. Это пока тестовая версия.';
+}
+</script>
+</body>
+</html>
